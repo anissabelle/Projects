@@ -1,0 +1,404 @@
+/*********  CSS File for cookbook.html  *********/
+/* Font styles and color guide at end of style sheet */
+
+/* Home*/
+html{
+  min-width: 400px; 
+  max-width: 1200px;
+  margin: auto;
+  overflow-x: hidden;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+body{
+  background-color: rgb(185, 185, 149) !important;
+  border-top: double 10px rgb(78, 57, 57);
+  overflow-x: hidden;
+  min-height: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+#main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+/* Scrollbar */
+::-webkit-scrollbar{
+  display: none; /* Scrollbar is hidden */
+}
+header{ 
+  font-family: "Radley",'Times New Roman', Times, serif;
+  color: rgb(53, 38, 38);
+  width: 100%;  
+}
+#navbar-container{
+  padding: 1%;
+  background-color: rgb(78, 57, 57);
+  border-bottom: double 10px rgb(185, 185, 149);
+}
+#navbar-container a{
+  white-space: nowrap; /* Prevents text from wrapping to next line */
+  color: antiquewhite;
+  text-decoration: none; 
+}
+#navbar-container a:hover{
+  color:rgb(141, 185, 156);
+}
+.horizontalBorders{
+  border-top: double 10px rgb(78, 57, 57);
+  border-bottom: double 10px rgb(78, 57, 57);
+  padding: 2%;
+  width: 100%;
+}
+#cursiveBox{
+  text-align: center;
+  margin-bottom: 5%;
+}
+#content{
+  padding-left: 10%;
+  padding-right: 10%;
+  border-bottom: double 10px rgb(78, 57, 57);
+  margin-bottom: 0;
+}
+#description2-box{
+  align-items: center;
+}
+#recipe-link-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width:100%;
+  color: rgb(64, 85, 71);
+  text-align: center;
+  font-family: "Radley",'Times New Roman', Times, serif;
+  margin:auto;
+  margin-bottom: 50px;
+}
+#recipe-link{
+  margin-top: 50px;
+  width: 80%;
+  border: solid rgb(64, 85, 71);
+  background-color: rgb(143, 179, 155);
+  color: rgb(64, 85, 71);
+  font-weight: 600;
+  font-size:24px;
+  text-decoration: none;
+}
+#recipe-link:hover{
+  background-color: rgb(64, 85, 71);
+  color: rgb(143, 179, 155);
+  border: solid rgb(143, 179, 155);
+}
+/* Recipe Form */
+#recipe-container{
+  padding: 40px;
+  background-color: rgb(203, 223, 209);
+  margin: auto;
+}
+#form-container{
+  display: flex;
+  justify-content: center; /* Form items centered */
+  margin: auto;
+  font-family: "Radley",'Times New Roman', Times, serif;
+}
+#recipeHeader{
+  margin: auto;
+  font-family: "Cedarville Cursive", 'Times New Roman', Times, serif;
+  color: rgb(64, 85, 71);
+  font-weight: 600;
+  font-size:40px;
+  border-bottom: solid;
+  text-align: center;
+  margin-bottom: 20px;
+}
+#recipe-description{
+  font-family: "Radley",'Times New Roman', Times, serif;
+  margin-bottom: 30px;
+  font-size: 18px;
+  color:  rgb(64, 85, 71);
+}
+.required-items{
+  font-size: 20px;
+  color:  rgb(64, 85, 71);
+}
+/* Buttons */
+.buttons{
+  display: flex;
+  position: relative;
+  left: 30px; /* Buttons appear tabbed */
+  flex-direction: column; /* Buttons appear a column */
+  height: fit-content;
+  width: fit-content;
+  margin: 5px;
+  font-size: 18px;
+  background-color: rgb(143, 179, 155);
+  color:  rgb(64, 85, 71);
+  border: solid 2px rgb(64, 85, 71);
+}
+.buttons:hover{
+  background-color: rgb(64, 85, 71);
+  color: rgb(143, 179, 155);
+  border: solid rgb(143, 179, 155);
+}
+.text-input{
+  background-color: rgb(143, 179, 155);
+  color:  rgb(64, 85, 71);
+  border: solid 2px rgb(64, 85, 71);
+  font-size: 18px;
+}
+.text-input:hover{
+  background-color: rgb(64, 85, 71);
+  color: rgb(143, 179, 155);
+  border: solid rgb(143, 179, 155);
+}
+#about-container{
+  background-color: rgb(203, 223, 209);
+  margin: auto;
+  width:80%;
+  border: double 10px rgb(78, 57, 57);
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+#about-header{
+  margin: auto;
+  font-family: "Cedarville Cursive", 'Times New Roman', Times, serif;
+  color: rgb(64, 85, 71);
+  font-weight: 600;
+  font-size:40px;
+  border-bottom: solid;
+  text-align: center;
+  margin-bottom: 20px;
+}
+#about-description{
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 40px;
+  padding-right: 40px;
+  text-wrap: balance;
+  font-family: "Radley",'Times New Roman', Times, serif;
+  color: rgb(64, 85, 71);
+  font-size: 18px;
+}
+/* Screens at or under 380px wide */
+@media(max-width: 380px){
+  #about-container{
+    position: relative;
+    top: 80px;
+  }
+    /* Recipe Form */
+  #recipe-container{
+    position: relative;
+    top: 70px;
+  }
+}
+/* X-Small Screens: Small phones */
+/* 0-600 pixels */
+@media(min-width: 0px){
+  /* Home */
+  #title{
+    padding-bottom: 4%;
+    padding-top: 15%;
+    font-size: 300%;
+  }
+  #navbar-container{
+    padding: 1%;
+    background-color: rgb(78, 57, 57);
+    border-bottom: double 10px rgb(185, 185, 149);
+  }
+  .cursiveText{
+    font-family: "Cedarville Cursive", 'Times New Roman', Times, serif;
+    color: rgb(64, 85, 71);
+    font-weight: 600;
+    font-size:24px;
+  }
+  #cookingImage{
+    position: relative;
+    border: 4px solid rgb(71, 62, 62);
+    padding: 5px;
+    min-width: 175px;
+    min-height: 175px;
+  }
+  #content{
+    margin-top: 50px;
+  }
+  #description{
+    max-width: 200px;
+    max-height:300px;
+    text-wrap: balance;
+    font-size: 24px;
+    font-family: "Radley",'Times New Roman', Times, serif;
+  }
+  #image-Description{
+    color: rgb(53, 38, 38);
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+  }
+  #description2{
+    font-size: 24px;
+    font-family: "Radley",'Times New Roman', Times, serif;
+    text-wrap: balance;
+    padding-bottom: 100px;
+  }
+}
+/* Small Screens: Portrait tablets and large phones */
+/* 601-767 pixels */
+@media(min-width: 600px){
+  #title{
+    padding-top: 12%;
+    padding-bottom: 5%;
+  }
+  .cursiveText{
+    font-weight: 600;
+    font-size: 200%;
+  }
+  #cookingImage{
+    max-width: 300px;
+    max-height: 300px;
+  }
+  #description{
+    max-height: 250px;
+    max-width: 200px;
+    font-size: 30px;
+    font-family: "Radley",'Times New Roman', Times, serif;
+  }
+  #image-Description{
+    margin-bottom:15px;
+  }
+  #description2{
+    font-size: 30px;
+  }
+  #recipe-link{
+    font-weight: 600;
+    font-size:50px;
+  }
+}
+
+/* Large/Medium Screens: tablets, laptops/desktops */
+/* 768-1199 pixels */
+@media(min-width: 768px){
+  html{
+    margin-top: 3%;
+  }
+  #navbar-container{
+    display: flex;
+    justify-content: flex-start;
+    gap:50px;
+  }
+  #navbar-container a{
+    width: 10%;
+    font-size: x-large;
+  }
+  #cookingImage{
+    border: 4px solid rgb(71, 62, 62);
+    padding: 5px;
+    max-height: 400px;
+    max-width: 400px;
+    margin: auto;
+  }
+  #title{
+    font-size: 500%;
+  }
+  .cursiveText{
+    font-weight: 600;
+    font-size: 300%; 
+  } 
+  #description{
+    max-height: 200px;
+    max-width: 250px;
+    text-wrap: balance;
+    font-size: 36px;
+    margin: auto;
+  }
+  #image-Description{
+    padding: 5px;
+    color: rgb(53, 38, 38);
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom:30px;
+  }
+  #description2{
+    margin:auto;
+    max-width: 800px;
+    font-size: 36px;
+    text-wrap: left;
+    margin-bottom:30px;
+  }
+  #Recipe-Header{
+    font-size: 300%;
+    font-weight: 500;
+  }
+  #recipe-link-container{
+    font-size: 300%;
+    font-weight: 600;
+  }
+  #recipe-container{
+    max-width: 80%;
+    max-height: 80%;
+    border: double 10px rgb(78, 57, 57);
+  }
+  #form-container{
+    height: 50vh;
+  }
+  #about-header{
+    font-size:300%;
+  }
+  #about-description{
+    font-size: 24px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+}
+/* X-Large Screens: large laptops/desktops */
+/* 1200 pixels and up */
+@media(min-width: 1200px){
+  html{
+    background-image: url("birmingham-museums-trust-Bin0C2RtQpI-unsplash.jpg");
+    background-size: cover;
+  }
+  body{
+    border: 4px solid rgb(71, 62, 62);
+  }
+  #navbar-container{
+    max-width: 1200px;
+    margin:auto;
+  }
+}
+
+
+/*****************  Font Styles  *****************/
+
+/*regular and regular italic Radley font */
+/*https://fonts.google.com/selection/embed*/
+.radley-regular {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.radley-regular-italic {
+  font-family: "Radley", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+
+/*Cursive custom font from Google Fonts*/
+.cedarville-cursive-regular {
+  font-family: "Cedarville Cursive", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+/*****************  Color Guide  *****************/
+/* Dark Brown: rgb(70, 19, 19) */
+/* Beige: rgb(185, 185, 149) */
+/* Light Green: rgb(141, 185, 156) */
+/* Dark Green: rgb(64, 85, 71) */
